@@ -1,0 +1,18 @@
+Known publication premiere-1798777319940 on sha256:3d6959c1821b092a04e003b7d0fffb738260af7213e9507de5baf34f9b3796a1
+ Container parallax-east-1  Recreate
+ Container parallax-east-1  Recreated
+ Container parallax-east-1  Starting
+ Container parallax-east-1  Started
+ Container parallax-east-1  Waiting
+ Container parallax-east-1  Healthy
+candidate { ok: true, node: 'east', release: 'wrong-revision' }
+Candidate sha256:5213fadf78523871da28f2a524efce31cab49722608f935b58a94db5edea8496 rejected by expected release gate
+ Container parallax-east-1  Recreate
+ Container parallax-east-1  Recreated
+ Container parallax-east-1  Starting
+ Container parallax-east-1  Started
+ Container parallax-east-1  Waiting
+ Container parallax-east-1  Healthy
+2027/01/01 04:28:26 [notice] 544#544: signal process started
+Restored sha256:3d6959c1821b092a04e003b7d0fffb738260af7213e9507de5baf34f9b3796a1
+Verified previous publication premiere-1798777319940 19

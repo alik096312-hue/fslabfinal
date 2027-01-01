@@ -1,0 +1,17 @@
+node_modules
+dist
+public
+*.sqlite*
+.env
+.git
+coverage
+*.log
+
+exports/
+evidence
+*.pdf
+*.zip
+*.md
+docs
+MANIFEST.sha256
+.github

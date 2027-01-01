@@ -1,0 +1,35 @@
+▶ HTTP contract (set BASE_URL to run)
+  ✔ requires session (8.441672ms)
+  ✔ requires director (13.850407ms)
+  ✔ rejects unknown evidence fields (12.879596ms)
+  ✔ rejects misplaced stall (10.263259ms)
+  ✔ rejects null optional (9.105336ms)
+  ✔ zero history survives refusals (13.403535ms)
+  ✔ simultaneous first decisions (239.273426ms)
+  ✔ rejects surplus solve fields (11.27389ms)
+  ✔ rejects nonboolean repair (10.630414ms)
+  ✔ rejects duplicate cue pixel (7.375215ms)
+  ✔ impossible cue reaches analysis (230.987814ms)
+  ✔ evidence identity (10.24787ms)
+  ✔ versioned planner (0.293819ms)
+  ✔ private check leaves Live untouched (26.238688ms)
+  ✔ missing target (7.133712ms)
+  ✔ competing queues serialize (20.566693ms)
+  ✔ retry returns historical response (16.715426ms)
+  ✔ future version (60.301029ms)
+  ✔ pending operator duty (19.577827ms)
+  ✔ same key in operator scope (113.270131ms)
+  ✔ changed outcome under old key (62.459558ms)
+  ✔ pinned view after Live (59.198772ms)
+  ✔ replay without future (5.434671ms)
+  ✔ replay earliest discrepancy (2.737383ms)
+  ✔ shared logout (31.809667ms)
+✔ HTTP contract (set BASE_URL to run) (1430.690961ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1898.105788

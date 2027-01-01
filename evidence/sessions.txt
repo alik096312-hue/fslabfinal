@@ -1,0 +1,9 @@
+Authenticated by expiry-12745
+west score expected 200 received 200
+west score expected 401 received 401
+Authenticated by west
+west score expected 200 received 200
+west show/session-role expected 200 received 200
+Wrong role west 403
+expiry-12745 logout expected 201 received 201
+west score expected 401 received 401

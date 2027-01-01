@@ -1,0 +1,9 @@
+groups:
+- name: festival
+  rules:
+  - alert: ReplicaLost
+    expr: sum(up{job="parallax"}) < 2
+    for: 6s
+  - alert: SlowConsole
+    expr: histogram_quantile(0.95,sum by(le)(rate(parallax_http_seconds_bucket[2m]))) > 0.5
+    for: 1m

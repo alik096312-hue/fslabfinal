@@ -1,0 +1,535 @@
+{
+  "info": {
+    "name": "Parallax",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Set base and directorPassword, operatorPassword, criticPassword as private environment variables. Run in order to create an isolated show and record one beat. No configured credentials are bundled."
+  },
+  "item": [
+    {
+      "name": "director sign in",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"director\",\"password\":\"{{directorPassword}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.set('token', pm.response.json().token);"
+            ]
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.collectionVariables.set('show','postman-'+Date.now());"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/score",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Show",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/show/{{show}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "open",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/show/{{show}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\":\"{{$guid}}\",\"version\":0,\"action\":\"open\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.test('version', function(){pm.expect(pm.response.json().version).to.eql(1);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Analysis",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/show/{{show}}/analysis",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Plan",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/show/{{show}}/plan",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});",
+              "pm.collectionVariables.set('target',JSON.stringify(pm.response.json().plan.path[0]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Private check",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/show/{{show}}/check",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"target\":{{target}},\"stall\":-1}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "queue",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/show/{{show}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\":\"{{$guid}}\",\"version\":1,\"action\":\"queue\",\"target\":{{target}}}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.test('version', function(){pm.expect(pm.response.json().version).to.eql(2);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign out",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/logout",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.unset('token');"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "operator sign in",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"operator\",\"password\":\"{{operatorPassword}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.set('token', pm.response.json().token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pending",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/show/{{show}}?at=2",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "record",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/show/{{show}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\":\"{{$guid}}\",\"version\":2,\"action\":\"record\",\"stall\":-1}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.test('version', function(){pm.expect(pm.response.json().version).to.eql(3);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign out",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/logout",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.unset('token');"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "critic sign in",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"critic\",\"password\":\"{{criticPassword}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.set('token', pm.response.json().token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Journal",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/show/{{show}}/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(200);});",
+              "pm.test('three decisions',function(){pm.expect(pm.response.json().length).to.eql(3);});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sign out",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/logout",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP success', function(){pm.response.to.have.status(201);});",
+              "pm.collectionVariables.unset('token');"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:3000"
+    },
+    {
+      "key": "show",
+      "value": "postman"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "directorPassword",
+      "value": ""
+    },
+    {
+      "key": "operatorPassword",
+      "value": ""
+    },
+    {
+      "key": "criticPassword",
+      "value": ""
+    },
+    {
+      "key": "target",
+      "value": ""
+    }
+  ]
+}

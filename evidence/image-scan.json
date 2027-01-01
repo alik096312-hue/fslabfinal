@@ -1,0 +1,14 @@
+{
+  "image": "sha256:17c048992ec8fdbaedfbf5ba4dfab47706cf803a671e305c351c447ae3cfd216",
+  "filter": "Trivy 0.65.0 HIGH,CRITICAL fix available",
+  "results": [
+    {
+      "target": "/tmp/final.tar (debian 12.15)",
+      "issues": []
+    },
+    {
+      "target": "Node.js",
+      "issues": []
+    }
+  ]
+}

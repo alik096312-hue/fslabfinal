@@ -1,0 +1,20 @@
+
+> parallax-studio@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ front corner (3.837137ms)
+✔ far corner (0.397121ms)
+✔ one ray (1.234886ms)
+✔ initial view (1.189131ms)
+✔ authority (1.496686ms)
+✔ open (0.742106ms)
+✔ stationary beat (0.830511ms)
+✔ photometry (0.551841ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 622.92776

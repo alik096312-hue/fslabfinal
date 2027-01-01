@@ -1,0 +1,254 @@
+{
+  "score": {
+    "title": "Caretaker",
+    "home": [
+      0,
+      2,
+      16
+    ],
+    "blocked": [],
+    "seal": [
+      0,
+      1,
+      2
+    ],
+    "haze": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cues": []
+  },
+  "opening": [
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      2,
+      7
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "full": {
+    "target": [
+      3,
+      2,
+      16
+    ],
+    "stall": -1,
+    "masks": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ]
+    ],
+    "diffs": [],
+    "distance": [],
+    "match": true,
+    "wall": {
+      "fresh": [
+        1
+      ],
+      "retained": [
+        0
+      ],
+      "shared": [
+        2,
+        8
+      ],
+      "visible": [
+        0,
+        1,
+        2,
+        8
+      ],
+      "breach": true,
+      "marks": [
+        {
+          "pixel": 0,
+          "previous": [
+            "A"
+          ],
+          "current": []
+        },
+        {
+          "pixel": 1,
+          "previous": [],
+          "current": [
+            "A"
+          ]
+        },
+        {
+          "pixel": 2,
+          "previous": [
+            "B"
+          ],
+          "current": [
+            "B"
+          ]
+        },
+        {
+          "pixel": 8,
+          "previous": [
+            "C"
+          ],
+          "current": [
+            "C"
+          ]
+        }
+      ]
+    },
+    "cells": [
+      3,
+      2,
+      16
+    ],
+    "moving": [
+      0
+    ],
+    "features": {
+      "contrast": 60,
+      "focus": 80,
+      "haze": 0
+    },
+    "p": 0.9035968200260185,
+    "frame": null,
+    "reason": "Seal breach"
+  },
+  "stalled": {
+    "target": [
+      3,
+      2,
+      16
+    ],
+    "stall": 0,
+    "masks": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        8
+      ]
+    ],
+    "diffs": [],
+    "distance": [],
+    "match": true,
+    "wall": {
+      "fresh": [],
+      "retained": [],
+      "shared": [
+        0,
+        2,
+        8
+      ],
+      "visible": [
+        0,
+        2,
+        8
+      ],
+      "breach": false,
+      "marks": [
+        {
+          "pixel": 0,
+          "previous": [
+            "A"
+          ],
+          "current": [
+            "A"
+          ]
+        },
+        {
+          "pixel": 2,
+          "previous": [
+            "B"
+          ],
+          "current": [
+            "B"
+          ]
+        },
+        {
+          "pixel": 8,
+          "previous": [
+            "C"
+          ],
+          "current": [
+            "C"
+          ]
+        }
+      ]
+    },
+    "cells": [
+      0,
+      2,
+      16
+    ],
+    "moving": [
+      0
+    ],
+    "features": {
+      "contrast": 60,
+      "focus": 100,
+      "haze": 0
+    },
+    "p": 0.9453116983589058,
+    "frame": {
+      "tick": 1,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        2,
+        16
+      ],
+      "fault": true,
+      "energy": 1,
+      "loss": 55
+    },
+    "reason": null
+  },
+  "explanation": "The wall keeps both exposures. A at 0 leaves mark 0, then at 3 adds mark 1. B supplies 2 and C supplies 8. A stall leaves A at 0 so the seal lacks 1. The same command can produce either photo. Only a receipt identifies the actual movement."
+}

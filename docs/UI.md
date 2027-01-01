@@ -1,0 +1,13 @@
+# Three desks
+
+Use separate browser profiles on the same origin and enter the same unused show name. Each tab keeps its bearer token in memory. Reloading requires another sign-in. The hash preserves the view, show and optional pinned version, for example `/#stage?show=night&at=2`. Use **Go live** to leave history. The live state and journal refresh every 3.5 seconds when idle. The service owns all authority checks.
+
+1. As director, **Open show**, **Calculate route**, then **Use preferred** or select a guaranteed alternative. On Stage, select a cube or a dark pixel to highlight the labels on that ray. For a single cube, **Private removal** recomputes the screens while retaining the previous wall. Restore the cube. Pick a private outcome, preview and compare its exposure with the live frame. Only **Queue frame** reserves the target.
+2. As operator, confirm each labelled movement on the pending desk. Record full execution or choose a moving label to stall once. Both advance the beat. Compare the planned and realised cells, previous wall and cost before requesting another target. Select **Policy** and calculate from the current version. Expand the outcome tree to see changed instructions. The reported pair is additional energy and loss.
+3. Repeat to labelled home. Director submits. Critic checks **Journal**, prints or exports the report and uses **Verify and publish** on Stage. The server replays decisions and checks the guarantee. Compare the request ID on acceptance with the journal entry. A lost reply permits retry with the same command key while the view remains open.
+4. To review a challenge, use **Score**. Change a cue pixel or edit the full JSON. Analyse and request minimum repair. Inspect each audience change before accepting under a new name. The original stays intact. Proofs from beat zero can be checked with `node scripts/verify.cjs FILE.json`. A later policy starts at that specific position and cannot certify the opening.
+5. Replay steps through decision versions, including Pending. Numbered beat buttons jump to completed frames. The caretaker example below Stage is independent of all shows.
+
+## Reproduction
+
+Build first. With an isolated orbit stack running, execute `BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/browser.cjs`. Set `CHROME` to the Chromium executable if it differs from `/usr/bin/chromium`. For the single-process profile run `node scripts/browser.cjs` against port 3000. The test creates fresh show names. It uses the API to complete intermediate beats after the opening UI stall. Local checks are in `evidence/browser-local.txt`. The two Stage screenshots show the development profile at 1180 and 375 CSS pixels wide.

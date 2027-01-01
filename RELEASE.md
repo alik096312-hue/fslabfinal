@@ -1,0 +1,37 @@
+# Release record • roll 241889
+
+Local branch festival began at 89c7436, an unchanged import of the supplied Parallax folder. The ZIP contained no Git history, remote, Classroom deadline or separate agreement file. The nine-page paper, README, starter interfaces, data and scripts formed the operating contract. See BOARD.md for acceptance criteria and ownership. The local release tag is festival-v1. The archive omits Git internals. evidence/commits.txt retains the history through the implementation and review. MANIFEST.sha256 covers every other packaged file.
+
+## Evidence and limits
+
+- The original eight tests passed before domain changes. They did not exercise the two-frame wall, exact masks, all stalls or retry semantics. The expanded suite passed 97 tests with real PostgreSQL and Redis and no skips. See evidence/tests.txt. All eight browser checks passed in Chromium, including pinned reconnect and a private repair. The 16-request Postman run passed 20 assertions. The isolated session check initially lost west DNS during the fault exercise and passed after recovery.
+- The supplied rehearsals, preferred publication, restoration, workload and Grafana evidence were captured on local integration builds. They are historical measurements. The initial application image ID was 5213fadf7852. The next build 3d6959c1821b exercised the routed client and replica replacement. The isolated rollback drill deliberately served a different image on east with a mismatched release marker. It restored 3d6959c1821b and checked the existing v19 publication. See evidence/rollback.txt. No database rollback was required.
+- Source 5d1da26 was packaged and extracted into a clean directory. The locked install, format, types, server and client builds ran there. The image ID is recorded in evidence/launch.txt. A fresh project with fresh credentials published a show, then changed SESSION_SECONDS from 2700 to 1800, verified that show and published again. The clean service suite and browser runs are in evidence/tests.txt and evidence/browser-final.txt. Local image IDs are Docker content hashes. They are not registry manifest digests.
+- npm audit recorded three moderate entries through TypeORM and zero high or critical entries. Its proposed upgrade crosses a major version. Retest migrations and compatibility before upgrading. Trivy's initial fixed HIGH/CRITICAL scan reported 36 entries under the runtime npm CLI. The application launches via Node. Revision fc83e63 removes the CLI tree after the build. Keep both scan summaries. The scan only assesses reported packages in scope and is not a general security guarantee.
+- No approved external target or credentials were supplied. GitHub Actions, registry publication, private remote, reviewed PR, hosted board and approved staging/exam promotion are unverified. No Classroom submission. Configure ENABLE_RELEASE=yes only with dedicated self-hosted parallax runners labelled staging and studio, separate private RELEASE_DIR values, GHCR pull rights and protected environment reviewers. The workflow gates publication on tests and scans, transports the tested image archive, and passes one pushed digest through both jobs. The script migrates under a lock and checks container IDs, application revision, authenticated publication and the previously saved show. Rollback assumes backward-compatible migrations. Back up separately before incompatible changes.
+
+## Design and self-review
+
+1. A pose sorted by occupancy loses label identity. Keep beat, ordered cells and stall flag under frozen score and model. The previous pose is needed to explain the exposure, but its contribution expires before the next transition. Independent exhaustive checks agree on energy, rounded loss and tie order. Reconsider the search representation if an unfamiliar dense repair exhausts available time or memory.
+2. A response lost after commit must be reproducible on either replica. Use a PostgreSQL per-show advisory lock before a row lock, then compare the full stored command for the same actor and key before testing staleness. Persist the exact response. A process mutex alone cannot serialize two replicas. A hash collision can serialize unrelated shows. Revisit if lock waits grow. evidence/sql.txt records a bounded collision test and the show/version index lookup, which adds index maintenance on every insert.
+3. A cache keyed only by show can serve a stale head or the wrong history. Resolve the head in PostgreSQL and address a rendered view by show, version and head fingerprint with 20-second expiry. An old fill cannot overwrite the next head. This deliberately retains a PostgreSQL read. See INCIDENT.md for measured latency and limits. Reconsider if head lookups dominate p95.
+4. A valid policy certificate proves the reported decisions and costs. The separate exhaustive oracle is needed for optimality. A tampered missing edge fails at the opening. The offline replay now recomputes preference and checks every queue. A dense arbitrary score can take longer than the supplied examples. The API's worker serializes calculations per replica. Reads stay independent. The model comparison is on a frozen score. Its robustness does not imply equal targets on every score.
+
+## Work and AI disclosure
+
+Codex and delegated Codex agents produced the implementation, tests, analysis and reports in this session. The user supplied the exam package, requirements and roll number. This is an AI work record and self-review. It asserts no human authorship, independent student verification or faculty approval. The student must be able to explain and adapt the work.
+
+|AI contribution|Evidence used to check it|Decision|
+|-|-|-|
+|Planner and proof agent proposed a deadline one beat early on the uninterrupted branch|Seed 301 oracle, bound corruption test, Matinee lower bound|Keep only while a stall remains|
+|API agent proposed snapshot and command replay|SQL upgrade, API conflict and retry tests, separate working restore|Store response and independently reconstruct history|
+|UI agent proposed coordinated forms and pinned replay|Chromium journeys, private preview and receipt assertions|Keep URL pin and explicit consent|
+|Integration agent selected lighting model and operations stack|Held-out Brier scores, per-receipt agreement, telemetry and incident checks|Keep logistic model and two independent replicas|
+
+The archive includes the original synthetic data. The baseline can be recreated from the supplied inner ZIP. For reproducible checks see OPERATIONS.md, API.md and docs/PLANNER.md. See CHECKLIST.md for the criterion map and the viva drill for individual work still required.
+
+## Final image
+
+The runtime-only correction produced Docker image ID `sha256:17c048992ec8fdbaedfbf5ba4dfab47706cf803a671e305c351c447ae3cfd216`. Trivy 0.65.0 with the downloaded database found zero remaining fixable high or critical entries in this image. Reproduce with `trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed parallax:local` after rebuilding. See evidence/initial-image-scan.json and evidence/image-scan.json. npm audit separately checks the lockfile. The three moderate entries remain.
+
+For the configuration and authenticated checks, evidence/launch.txt covers the clean project and changed session lifetime. The final runtime reuses this project and volume. See evidence/final-smoke.txt and evidence/tests-final.txt. The browser suite covered the identical application bundle before the runtime-only cleanup.

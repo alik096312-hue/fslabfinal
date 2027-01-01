@@ -1,0 +1,315 @@
+{
+  "model": {
+    "version": "logit-2",
+    "w": [
+      -2.5519022862795917,
+      3.902771851837357,
+      3.060104065228651,
+      -2.517644133756289
+    ],
+    "trainingRows": 1500,
+    "features": [
+      "1",
+      "contrast/100",
+      "focus/100",
+      "haze/25"
+    ]
+  },
+  "prevalence": 0.44666666666666666,
+  "low": 0.5528781793842035,
+  "high": 0.34130146082337315,
+  "selection": {
+    "prevalence": {
+      "n": 300,
+      "mse": 0.24324444444444457,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 300,
+          "predicted": 0.44666666666666865,
+          "observed": 0.41
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    },
+    "logistic": {
+      "n": 300,
+      "mse": 0.15642801552004368,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 94,
+          "predicted": 0.09620735844171868,
+          "observed": 0.09574468085106383
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 69,
+          "predicted": 0.29720562263066047,
+          "observed": 0.2608695652173913
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 50,
+          "predicted": 0.4971019973868133,
+          "observed": 0.56
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 49,
+          "predicted": 0.683167253642924,
+          "observed": 0.7142857142857143
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 38,
+          "predicted": 0.879988818862085,
+          "observed": 0.868421052631579
+        }
+      ]
+    },
+    "hazeStump": {
+      "n": 300,
+      "mse": 0.2357234487038562,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 154,
+          "predicted": 0.34130146082337365,
+          "observed": 0.3246753246753247
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 146,
+          "predicted": 0.552878179384204,
+          "observed": 0.5
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    }
+  },
+  "winner": "logistic",
+  "evaluation": {
+    "prevalence": {
+      "n": 1000,
+      "mse": 0.2464444444444462,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 1000,
+          "predicted": 0.44666666666666144,
+          "observed": 0.44
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    },
+    "logistic": {
+      "n": 1000,
+      "mse": 0.1651889585899697,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 282,
+          "predicted": 0.10549063887861146,
+          "observed": 0.1099290780141844
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 202,
+          "predicted": 0.3038533305536018,
+          "observed": 0.28217821782178215
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 181,
+          "predicted": 0.49930469827024604,
+          "observed": 0.4861878453038674
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 170,
+          "predicted": 0.6916346031266223,
+          "observed": 0.7058823529411765
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 165,
+          "predicted": 0.8838216240328233,
+          "observed": 0.8727272727272727
+        }
+      ]
+    },
+    "hazeStump": {
+      "n": 1000,
+      "mse": 0.2347911569037769,
+      "bands": [
+        {
+          "interval": "[0,0.2)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.2,0.4)",
+          "n": 500,
+          "predicted": 0.34130146082337015,
+          "observed": 0.332
+        },
+        {
+          "interval": "[0.4,0.6)",
+          "n": 500,
+          "predicted": 0.5528781793842072,
+          "observed": 0.548
+        },
+        {
+          "interval": "[0.6,0.8)",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        },
+        {
+          "interval": "[0.8,1]",
+          "n": 0,
+          "predicted": null,
+          "observed": null
+        }
+      ]
+    }
+  },
+  "poor": {
+    "batch": 98,
+    "n": 20,
+    "mse": 0.28310258224478974,
+    "bands": [
+      {
+        "interval": "[0,0.2)",
+        "n": 9,
+        "predicted": 0.11120348395479833,
+        "observed": 0.5555555555555556
+      },
+      {
+        "interval": "[0.2,0.4)",
+        "n": 3,
+        "predicted": 0.29998288052600747,
+        "observed": 0.3333333333333333
+      },
+      {
+        "interval": "[0.4,0.6)",
+        "n": 2,
+        "predicted": 0.5020165355812218,
+        "observed": 1
+      },
+      {
+        "interval": "[0.6,0.8)",
+        "n": 3,
+        "predicted": 0.6715994847378042,
+        "observed": 0.6666666666666666
+      },
+      {
+        "interval": "[0.8,1]",
+        "n": 3,
+        "predicted": 0.8563180398095064,
+        "observed": 1
+      }
+    ],
+    "predicted": 0.3744282820987791,
+    "observed": 0.65,
+    "largestErrors": [
+      {
+        "batch": 98,
+        "contrast": 42,
+        "focus": 4,
+        "haze": 20,
+        "visible": 1,
+        "p": 0.05708421966791893
+      },
+      {
+        "batch": 98,
+        "contrast": 34,
+        "focus": 17,
+        "haze": 17,
+        "visible": 1,
+        "p": 0.08190504929347803
+      },
+      {
+        "batch": 98,
+        "contrast": 55,
+        "focus": 18,
+        "haze": 20,
+        "visible": 1,
+        "p": 0.13369518661825402
+      },
+      {
+        "batch": 98,
+        "contrast": 26,
+        "focus": 20,
+        "haze": 5,
+        "visible": 1,
+        "p": 0.1933029389605052
+      }
+    ]
+  }
+}

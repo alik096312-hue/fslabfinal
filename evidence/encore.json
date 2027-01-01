@@ -1,0 +1,7634 @@
+[
+  {
+    "seq": 1,
+    "show": "encore-1798777369855",
+    "version": 1,
+    "actor": "director",
+    "key": "beat-0",
+    "command": {
+      "key": "beat-0",
+      "version": 0,
+      "action": "open"
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 1,
+      "pending": [],
+      "tick": 0,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 1,
+      "pending": [],
+      "tick": 0,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          4,
+          7
+        ],
+        "retained": [],
+        "shared": [],
+        "visible": [
+          0,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "e4f43019-244c-40be-9712-f43143c6624d",
+    "at": "2027-01-01T04:22:50.438Z"
+  },
+  {
+    "seq": 2,
+    "show": "encore-1798777369855",
+    "version": 2,
+    "actor": "director",
+    "key": "beat-1",
+    "command": {
+      "key": "beat-1",
+      "version": 1,
+      "action": "queue",
+      "target": [
+        1,
+        7,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 0,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 0,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          4,
+          7
+        ],
+        "retained": [],
+        "shared": [],
+        "visible": [
+          0,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "a776d336-3491-4160-a255-43b4e325ceff",
+    "at": "2027-01-01T04:22:50.499Z"
+  },
+  {
+    "seq": 3,
+    "show": "encore-1798777369855",
+    "version": 3,
+    "actor": "operator",
+    "key": "beat-2",
+    "command": {
+      "key": "beat-2",
+      "version": 2,
+      "action": "record",
+      "stall": 1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 3,
+      "pending": [],
+      "tick": 1,
+      "cells": [
+        1,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 2,
+      "loss": 115,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 3,
+      "pending": [],
+      "tick": 1,
+      "cells": [
+        1,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 2,
+      "loss": 115,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1
+        ],
+        "retained": [
+          0
+        ],
+        "shared": [
+          4,
+          7
+        ],
+        "visible": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "bdf79423-64a3-4144-8a1c-5bcabe796bdf",
+    "at": "2027-01-01T04:22:50.535Z"
+  },
+  {
+    "seq": 4,
+    "show": "encore-1798777369855",
+    "version": 4,
+    "actor": "director",
+    "key": "beat-3",
+    "command": {
+      "key": "beat-3",
+      "version": 3,
+      "action": "queue",
+      "target": [
+        1,
+        7,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 1,
+      "cells": [
+        1,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 2,
+      "loss": 115,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 1,
+      "cells": [
+        1,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 2,
+      "loss": 115,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1
+        ],
+        "retained": [
+          0
+        ],
+        "shared": [
+          4,
+          7
+        ],
+        "visible": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "7a586e82-e82d-48c0-84c3-88ab1eef52f2",
+    "at": "2027-01-01T04:22:50.606Z"
+  },
+  {
+    "seq": 5,
+    "show": "encore-1798777369855",
+    "version": 5,
+    "actor": "operator",
+    "key": "beat-4",
+    "command": {
+      "key": "beat-4",
+      "version": 4,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 5,
+      "pending": [],
+      "tick": 2,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        8,
+        13
+      ],
+      "energy": 3,
+      "loss": 378,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 5,
+      "pending": [],
+      "tick": 2,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        8,
+        13
+      ],
+      "energy": 3,
+      "loss": 378,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          3
+        ],
+        "retained": [
+          4
+        ],
+        "shared": [
+          1,
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "1c5fb3d8-1216-4b6c-866f-6cd239a9876d",
+    "at": "2027-01-01T04:22:50.652Z"
+  },
+  {
+    "seq": 6,
+    "show": "encore-1798777369855",
+    "version": 6,
+    "actor": "director",
+    "key": "beat-5",
+    "command": {
+      "key": "beat-5",
+      "version": 5,
+      "action": "queue",
+      "target": [
+        10,
+        16,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 6,
+      "pending": [
+        10,
+        16,
+        13
+      ],
+      "tick": 2,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        8,
+        13
+      ],
+      "energy": 3,
+      "loss": 378,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 6,
+      "pending": [
+        10,
+        16,
+        13
+      ],
+      "tick": 2,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        8,
+        13
+      ],
+      "energy": 3,
+      "loss": 378,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          3
+        ],
+        "retained": [
+          4
+        ],
+        "shared": [
+          1,
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "071a41bf-4bc9-44ad-b15c-e3723561c9c8",
+    "at": "2027-01-01T04:22:50.713Z"
+  },
+  {
+    "seq": 7,
+    "show": "encore-1798777369855",
+    "version": 7,
+    "actor": "operator",
+    "key": "beat-6",
+    "command": {
+      "key": "beat-6",
+      "version": 6,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 7,
+      "pending": [],
+      "tick": 3,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 7,
+      "loss": 605,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 7,
+      "pending": [],
+      "tick": 3,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 7,
+      "loss": 605,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          6,
+          8
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 6,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "7bbbb1e3-9150-43d9-9209-0a566e878bf4",
+    "at": "2027-01-01T04:22:50.744Z"
+  },
+  {
+    "seq": 8,
+    "show": "encore-1798777369855",
+    "version": 8,
+    "actor": "director",
+    "key": "beat-7",
+    "command": {
+      "key": "beat-7",
+      "version": 7,
+      "action": "queue",
+      "target": [
+        10,
+        16,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 8,
+      "pending": [
+        10,
+        16,
+        13
+      ],
+      "tick": 3,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 7,
+      "loss": 605,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 8,
+      "pending": [
+        10,
+        16,
+        13
+      ],
+      "tick": 3,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 7,
+      "loss": 605,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          6,
+          8
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 6,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "b8509f32-7c5a-4368-bb55-83b2dfe5a1a4",
+    "at": "2027-01-01T04:22:50.778Z"
+  },
+  {
+    "seq": 9,
+    "show": "encore-1798777369855",
+    "version": 9,
+    "actor": "operator",
+    "key": "beat-8",
+    "command": {
+      "key": "beat-8",
+      "version": 8,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 9,
+      "pending": [],
+      "tick": 4,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 7,
+      "loss": 742,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 9,
+      "pending": [],
+      "tick": 4,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 7,
+      "loss": 742,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          6,
+          7,
+          8
+        ],
+        "visible": [
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "cfa22228-fbbf-41b3-865e-3525430f0013",
+    "at": "2027-01-01T04:22:50.820Z"
+  },
+  {
+    "seq": 10,
+    "show": "encore-1798777369855",
+    "version": 10,
+    "actor": "director",
+    "key": "beat-9",
+    "command": {
+      "key": "beat-9",
+      "version": 9,
+      "action": "queue",
+      "target": [
+        1,
+        7,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 10,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 4,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 7,
+      "loss": 742,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 10,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 4,
+      "cells": [
+        10,
+        16,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 7,
+      "loss": 742,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          6,
+          7,
+          8
+        ],
+        "visible": [
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "397821ee-ea08-4fd5-ac1a-22ab25ec2243",
+    "at": "2027-01-01T04:22:50.853Z"
+  },
+  {
+    "seq": 11,
+    "show": "encore-1798777369855",
+    "version": 11,
+    "actor": "operator",
+    "key": "beat-10",
+    "command": {
+      "key": "beat-10",
+      "version": 10,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 11,
+      "pending": [],
+      "tick": 5,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 11,
+      "loss": 1338,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 11,
+      "pending": [],
+      "tick": 5,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 11,
+      "loss": 1338,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1,
+          3
+        ],
+        "retained": [
+          6,
+          8
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          }
+        ]
+      }
+    },
+    "request": "77d7ec4f-da13-49ea-b25e-52880fd156d6",
+    "at": "2027-01-01T04:22:50.870Z"
+  },
+  {
+    "seq": 12,
+    "show": "encore-1798777369855",
+    "version": 12,
+    "actor": "director",
+    "key": "beat-11",
+    "command": {
+      "key": "beat-11",
+      "version": 11,
+      "action": "queue",
+      "target": [
+        1,
+        7,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 12,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 5,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 11,
+      "loss": 1338,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 12,
+      "pending": [
+        1,
+        7,
+        13
+      ],
+      "tick": 5,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        10,
+        16,
+        13
+      ],
+      "energy": 11,
+      "loss": 1338,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1,
+          3
+        ],
+        "retained": [
+          6,
+          8
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          }
+        ]
+      }
+    },
+    "request": "e8ce2f7f-4c40-444b-b124-a9a4391bc49d",
+    "at": "2027-01-01T04:22:50.896Z"
+  },
+  {
+    "seq": 13,
+    "show": "encore-1798777369855",
+    "version": 13,
+    "actor": "operator",
+    "key": "beat-12",
+    "command": {
+      "key": "beat-12",
+      "version": 12,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 13,
+      "pending": [],
+      "tick": 6,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 11,
+      "loss": 1434,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 13,
+      "pending": [],
+      "tick": 6,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 11,
+      "loss": 1434,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          1,
+          3,
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "2e63e389-b136-413b-82a6-10f71e357aeb",
+    "at": "2027-01-01T04:22:50.928Z"
+  },
+  {
+    "seq": 14,
+    "show": "encore-1798777369855",
+    "version": 14,
+    "actor": "director",
+    "key": "beat-13",
+    "command": {
+      "key": "beat-13",
+      "version": 13,
+      "action": "queue",
+      "target": [
+        0,
+        8,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 14,
+      "pending": [
+        0,
+        8,
+        13
+      ],
+      "tick": 6,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 11,
+      "loss": 1434,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 14,
+      "pending": [
+        0,
+        8,
+        13
+      ],
+      "tick": 6,
+      "cells": [
+        1,
+        7,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 11,
+      "loss": 1434,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          1,
+          3,
+          7
+        ],
+        "visible": [
+          1,
+          3,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "c969ed42-0dc1-4acb-814d-62495bb99f44",
+    "at": "2027-01-01T04:22:50.955Z"
+  },
+  {
+    "seq": 15,
+    "show": "encore-1798777369855",
+    "version": 15,
+    "actor": "operator",
+    "key": "beat-14",
+    "command": {
+      "key": "beat-14",
+      "version": 14,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 15,
+      "pending": [],
+      "tick": 7,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 13,
+      "loss": 1628,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 15,
+      "pending": [],
+      "tick": 7,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 13,
+      "loss": 1628,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          4
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 4,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "269eb030-5490-44eb-b5e0-e43ae5fecb0a",
+    "at": "2027-01-01T04:22:51.018Z"
+  },
+  {
+    "seq": 16,
+    "show": "encore-1798777369855",
+    "version": 16,
+    "actor": "director",
+    "key": "beat-15",
+    "command": {
+      "key": "beat-15",
+      "version": 15,
+      "action": "queue",
+      "target": [
+        0,
+        8,
+        13
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 16,
+      "pending": [
+        0,
+        8,
+        13
+      ],
+      "tick": 7,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 13,
+      "loss": 1628,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 16,
+      "pending": [
+        0,
+        8,
+        13
+      ],
+      "tick": 7,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        1,
+        7,
+        13
+      ],
+      "energy": 13,
+      "loss": 1628,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          4
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          7
+        ],
+        "visible": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 4,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "487e985b-d5e6-444b-9c01-6f0434227c20",
+    "at": "2027-01-01T04:22:51.320Z"
+  },
+  {
+    "seq": 17,
+    "show": "encore-1798777369855",
+    "version": 17,
+    "actor": "operator",
+    "key": "beat-16",
+    "command": {
+      "key": "beat-16",
+      "version": 16,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 17,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 17,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          0,
+          4,
+          7
+        ],
+        "visible": [
+          0,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "6173c256-2f33-4411-a7ff-8059e2ef6a78",
+    "at": "2027-01-01T04:22:51.391Z"
+  },
+  {
+    "seq": 18,
+    "show": "encore-1798777369855",
+    "version": 18,
+    "actor": "director",
+    "key": "beat-17",
+    "command": {
+      "key": "beat-17",
+      "version": 17,
+      "action": "submit"
+    },
+    "snapshot": {
+      "phase": "Review",
+      "version": 18,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Review",
+      "version": 18,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          0,
+          4,
+          7
+        ],
+        "visible": [
+          0,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "2008f0c2-0b39-4239-91a6-957309be123b",
+    "at": "2027-01-01T04:22:51.424Z"
+  },
+  {
+    "seq": 19,
+    "show": "encore-1798777369855",
+    "version": 19,
+    "actor": "critic",
+    "key": "beat-18",
+    "command": {
+      "key": "beat-18",
+      "version": 18,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 19,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Published",
+      "version": 19,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        8,
+        13
+      ],
+      "previous": [
+        0,
+        8,
+        13
+      ],
+      "energy": 13,
+      "loss": 1701,
+      "fault": true,
+      "score": {
+        "title": "The Ferryman",
+        "home": [
+          0,
+          8,
+          13
+        ],
+        "blocked": [
+          5,
+          11
+        ],
+        "seal": [
+          0,
+          4,
+          8
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                4
+              ],
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": false,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          0,
+          4,
+          7
+        ],
+        "visible": [
+          0,
+          4,
+          7
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 4,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 7,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "7baa4f37-9b90-47b6-a998-79c9bc3f0d0e",
+    "at": "2027-01-01T04:22:51.473Z"
+  }
+]

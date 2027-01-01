@@ -1,0 +1,103 @@
+sha256:f3d6db39270de65d473b8a32a86d9c6cd0d7716d3388450b07994c21529eb5a6
+ Network festival_default  Creating
+ Network festival_default  Created
+ Volume festival_pg  Creating
+ Volume festival_pg  Created
+ Container festival-db-1  Creating
+ Container festival-cache-1  Creating
+ Container festival-prometheus-1  Creating
+ Container festival-grafana-1  Creating
+ Container festival-cache-1  Created
+ Container festival-prometheus-1  Created
+ Container festival-db-1  Created
+ Container festival-east-1  Creating
+ Container festival-west-1  Creating
+ Container festival-grafana-1  Created
+ Container festival-west-1  Created
+ Container festival-east-1  Created
+ Container festival-edge-1  Creating
+ Container festival-edge-1  Created
+ Container festival-prometheus-1  Starting
+ Container festival-cache-1  Starting
+ Container festival-grafana-1  Starting
+ Container festival-db-1  Starting
+ Container festival-prometheus-1  Started
+ Container festival-grafana-1  Started
+ Container festival-cache-1  Started
+ Container festival-db-1  Started
+ Container festival-db-1  Waiting
+ Container festival-db-1  Waiting
+ Container festival-db-1  Healthy
+ Container festival-db-1  Healthy
+ Container festival-west-1  Starting
+ Container festival-east-1  Starting
+ Container festival-east-1  Started
+ Container festival-west-1  Started
+ Container festival-east-1  Waiting
+ Container festival-west-1  Waiting
+ Container festival-west-1  Healthy
+ Container festival-east-1  Healthy
+ Container festival-edge-1  Starting
+ Container festival-edge-1  Started
+ Container festival-grafana-1  Waiting
+ Container festival-db-1  Waiting
+ Container festival-cache-1  Waiting
+ Container festival-east-1  Waiting
+ Container festival-west-1  Waiting
+ Container festival-edge-1  Waiting
+ Container festival-prometheus-1  Waiting
+ Container festival-cache-1  Healthy
+ Container festival-west-1  Healthy
+ Container festival-prometheus-1  Healthy
+ Container festival-db-1  Healthy
+ Container festival-grafana-1  Healthy
+ Container festival-east-1  Healthy
+ Container festival-edge-1  Healthy
+NAME                    IMAGE                    COMMAND                  SERVICE      CREATED          STATUS                    PORTS
+festival-cache-1        redis:7-alpine           "docker-entrypoint.s…"   cache        39 seconds ago   Up 18 seconds (healthy)   6379/tcp
+festival-db-1           postgres:17-alpine       "docker-entrypoint.s…"   db           39 seconds ago   Up 18 seconds (healthy)   5432/tcp
+festival-east-1         parallax:festival        "docker-entrypoint.s…"   east         35 seconds ago   Up 11 seconds (healthy)   3000/tcp
+festival-edge-1         nginx:alpine             "/docker-entrypoint.…"   edge         20 seconds ago   Up 4 seconds (healthy)    127.0.0.1:8080->80/tcp
+festival-grafana-1      grafana/grafana:12.1.0   "/run.sh"                grafana      39 seconds ago   Up 18 seconds (healthy)   127.0.0.1:3100->3000/tcp
+festival-prometheus-1   prom/prometheus:v3.5.0   "/bin/prometheus --c…"   prometheus   39 seconds ago   Up 18 seconds (healthy)   127.0.0.1:9090->9090/tcp
+festival-west-1         parallax:festival        "docker-entrypoint.s…"   west         35 seconds ago   Up 11 seconds (healthy)   3000/tcp
+smoke-1798777821718 Published 19
+{"release":"festival-v1","model":"logit-2","id":"smoke-1798777821718","version":19,"energy":12,"loss":1963}
+ Container festival-grafana-1  Running
+ Container festival-cache-1  Running
+ Container festival-db-1  Running
+ Container festival-prometheus-1  Running
+ Container festival-west-1  Recreate
+ Container festival-east-1  Recreate
+ Container festival-east-1  Recreated
+ Container festival-west-1  Recreated
+ Container festival-edge-1  Running
+ Container festival-db-1  Waiting
+ Container festival-db-1  Waiting
+ Container festival-db-1  Healthy
+ Container festival-west-1  Starting
+ Container festival-db-1  Healthy
+ Container festival-east-1  Starting
+ Container festival-east-1  Started
+ Container festival-west-1  Started
+ Container festival-east-1  Waiting
+ Container festival-west-1  Waiting
+ Container festival-west-1  Healthy
+ Container festival-east-1  Healthy
+ Container festival-edge-1  Waiting
+ Container festival-prometheus-1  Waiting
+ Container festival-grafana-1  Waiting
+ Container festival-db-1  Waiting
+ Container festival-cache-1  Waiting
+ Container festival-east-1  Waiting
+ Container festival-west-1  Waiting
+ Container festival-east-1  Healthy
+ Container festival-west-1  Healthy
+ Container festival-cache-1  Healthy
+ Container festival-db-1  Healthy
+ Container festival-grafana-1  Healthy
+ Container festival-prometheus-1  Healthy
+ Container festival-edge-1  Healthy
+Verified previous publication smoke-1798777821718 19
+smoke-1798777851098 Published 19
+{"release":"festival-v1","model":"logit-2","id":"smoke-1798777851098","version":19,"energy":12,"loss":1963}

@@ -1,0 +1,96 @@
+name: Festival
+on: [push, pull_request, workflow_dispatch]
+permissions: {contents: read}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_ID: ${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - run: npm run check
+      - run: npm run train && git diff --exit-code data && npm run build
+      - run: mkdir -p checks && node --test --test-reporter=junit tests/*.test.cjs >checks/unit.xml
+      - run: npm audit --audit-level=high --json >checks/audit.json
+      - run: docker build --label org.opencontainers.image.revision="$GITHUB_SHA" -t parallax:local .
+      - uses: aquasecurity/trivy-action@0.33.1
+        with:
+          image-ref: parallax:local
+          format: json
+          output: checks/trivy.json
+          exit-code: '1'
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+      - run: node scripts/setup.cjs && docker compose up --no-build -d --wait
+      - run: |
+          export BASE_URL=http://127.0.0.1:8080 EXPECT_REDIS=1
+          node --env-file=.env --test --test-reporter=junit tests/api.test.cjs >checks/api.xml
+          node --env-file=.env scripts/rehearsal.cjs
+          CHROME=$(which google-chrome) node --env-file=.env scripts/browser.cjs >checks/browser.txt
+          bash scripts/sql-check.sh >checks/database.txt
+          node --env-file=.env scripts/load.cjs
+          cp evidence/healthy.json checks/
+      - if: always()
+        run: docker compose down
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: verification, path: checks}
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: docker save parallax:local -o /tmp/tested.tar
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with: {name: tested, path: /tmp/tested.tar, retention-days: 1}
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions: {contents: read, packages: write}
+    outputs:
+      image: ${{ steps.push.outputs.image }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: tested}
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: push
+        run: |
+          docker load -i tested.tar
+          repo="ghcr.io/${GITHUB_REPOSITORY,,}"
+          docker tag parallax:local "$repo:$GITHUB_SHA"
+          docker push "$repo:$GITHUB_SHA"
+          echo "image=$(docker inspect --format='{{index .RepoDigests 0}}' "$repo:$GITHUB_SHA")" >> "$GITHUB_OUTPUT"
+  stage:
+    needs: publish
+    if: vars.ENABLE_RELEASE == 'yes'
+    environment: staging
+    runs-on: [self-hosted, parallax, staging]
+    concurrency: festival-staging
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: bash ops/release.sh
+        env:
+          IMAGE: ${{ needs.publish.outputs.image }}
+          RELEASE_DIR: ${{ vars.RELEASE_DIR }}
+          RELEASE_ID: ${{ github.sha }}
+  exam:
+    needs: [stage, publish]
+    environment: studio
+    runs-on: [self-hosted, parallax, studio]
+    concurrency: festival-exam
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: bash ops/release.sh
+        env:
+          IMAGE: ${{ needs.publish.outputs.image }}
+          RELEASE_DIR: ${{ vars.RELEASE_DIR }}
+          RELEASE_ID: ${{ github.sha }}

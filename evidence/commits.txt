@@ -1,0 +1,8 @@
+3198972 Document the rehearsal, measured incident, critic findings and self-review
+fc83e63 P5 Remove unused npm CLI tree from runtime after Trivy findings
+5d1da26 P5 Keep host cache isolated and minimize Docker build layers
+368ed8b P2–5 Cross-check alternative queues with the oracle and gate image promotion
+78dc64c P2–4 Integrate adaptive policy, proof, validated ledger, recovery and routed desks
+fc59485 P5 Instrument two desks and add deterministic incident, publication and packaging tools
+4c2c0bd P1 Fit on intact sessions and retain held-out calibration and browser dependency
+89c7436 starter

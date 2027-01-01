@@ -1,0 +1,35 @@
+{
+  "edit": [
+    2,
+    0,
+    0
+  ],
+  "original": {
+    "cost": [
+      14,
+      1568
+    ],
+    "verified": 22,
+    "feasible": true,
+    "exhaustiveStates": 1061,
+    "preferred": {
+      "cost": [
+        14,
+        1568
+      ],
+      "target": [
+        1,
+        7,
+        13
+      ]
+    }
+  },
+  "revised": {
+    "cost": null,
+    "verified": 31,
+    "feasible": false,
+    "exhaustiveStates": 31,
+    "preferred": null
+  },
+  "reason": "Returning all labels home cannot satisfy a missed earlier projection. Even identical poses and ticks can differ in their remaining stall budget. Full execution is still compulsory after any stall."
+}

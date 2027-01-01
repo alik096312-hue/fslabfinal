@@ -1,0 +1,81 @@
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+INSERT 0 1
+INSERT 0 1
+CREATE TABLE
+CREATE TABLE
+NOTICE:  relation "show" already exists, skipping
+NOTICE:  relation "decision" already exists, skipping
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+DO
+CREATE FUNCTION
+CREATE TRIGGER
+ version |            applied            
+---------+-------------------------------
+       1 | 2027-01-01 04:20:53.427042+00
+       2 | 2027-01-01 04:20:53.435114+00
+(2 rows)
+
+DO
+    id    |                                                 state                                                 
+----------+-------------------------------------------------------------------------------------------------------
+ retained | {"version":1,"phase":"Live","cells":[0,2,16],"pending":[],"tick":0,"energy":0,"loss":0,"fault":false}
+(1 row)
+
+INSERT 0 5000
+INSERT 0 100000
+ANALYZE
+                                                              QUERY PLAN                                                              
+--------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using decision_show_version_key on decision  (cost=0.42..8.44 rows=1 width=134) (actual time=0.017..0.018 rows=1 loops=1)
+   Index Cond: (((show)::text = 'synthetic-3741'::text) AND (version = 11))
+   Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=56
+ Planning Time: 0.374 ms
+ Execution Time: 0.032 ms
+(7 rows)
+
+BEGIN
+SET
+ pg_backend_pid |        clock_timestamp        
+----------------+-------------------------------
+            109 | 2027-01-01 04:20:59.670944+00
+(1 row)
+
+NOTICE:  Contested creation timed out as expected
+DO
+        clock_timestamp        | pg_advisory_xact_lock 
+-------------------------------+-----------------------
+ 2027-01-01 04:21:00.023655+00 | 
+(1 row)
+
+COMMIT
+BEGIN
+ pg_backend_pid | pg_advisory_xact_lock 
+----------------+-----------------------
+            102 | 
+(1 row)
+
+ pg_sleep 
+----------
+ 
+(1 row)
+
+COMMIT
+        clock_timestamp        | pg_advisory_xact_lock 
+-------------------------------+-----------------------
+ 2027-01-01 04:21:02.058573+00 | 
+(1 row)
+
+NOTICE:  drop cascades to 5 other objects
+DETAIL:  drop cascades to table lab_3876.show
+drop cascades to table lab_3876.decision
+drop cascades to table lab_3876.schema_version
+drop cascades to table lab_3876.revoked
+drop cascades to function lab_3876.journal_guard()
+DROP SCHEMA

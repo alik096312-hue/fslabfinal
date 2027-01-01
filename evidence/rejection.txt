@@ -1,0 +1,17 @@
+/workspace/src/Parallax/dist/verify.js:163
+            throw Error(id + ": " + reason);
+            ^
+
+Error: 0:0:0,2,16: branch count
+    at fail (/workspace/src/Parallax/dist/verify.js:163:19)
+    at visit (/workspace/src/Parallax/dist/verify.js:203:17)
+    at verify (/workspace/src/Parallax/dist/verify.js:232:18)
+    at Object.<anonymous> (/workspace/src/Parallax/scripts/verify.cjs:10:21)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+
+Node.js v24.22.3

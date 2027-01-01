@@ -1,0 +1,42 @@
+evidence/proofs/twins.json {
+  cost: [ 14, 2044 ],
+  verified: 21,
+  feasible: true,
+  exhaustiveStates: 314,
+  preferred: { cost: [ 14, 2044 ], target: [ 3, 5, 16 ] }
+}
+evidence/proofs/ferryman.json {
+  cost: [ 14, 1568 ],
+  verified: 22,
+  feasible: true,
+  exhaustiveStates: 1061,
+  preferred: { cost: [ 14, 1568 ], target: [ 1, 7, 13 ] }
+}
+evidence/proofs/matinee.json {
+  cost: null,
+  verified: 1,
+  feasible: false,
+  exhaustiveStates: 928,
+  preferred: null
+}
+evidence/proofs/ferryman-toggle.json {
+  cost: null,
+  verified: 31,
+  feasible: false,
+  exhaustiveStates: 31,
+  preferred: null
+}
+evidence/proofs/concession.json {
+  cost: [ 14, 2151 ],
+  verified: 21,
+  feasible: true,
+  exhaustiveStates: 574,
+  preferred: { cost: [ 14, 2151 ], target: [ 0, 2, 16 ] }
+}
+evidence/proofs/probe.json {
+  cost: [ 9, 3515 ],
+  verified: 19,
+  feasible: true,
+  exhaustiveStates: 491,
+  preferred: { cost: [ 9, 3515 ], target: [ 5, 14 ] }
+}

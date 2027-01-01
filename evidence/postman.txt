@@ -1,0 +1,18 @@
+Newman 6.2.3 http://127.0.0.1:8080
+director sign in 201
+Score 200
+Show 200
+open 201
+Analysis 200
+Plan 200
+Private check 201
+queue 201
+Sign out 201
+operator sign in 201
+Pending 200
+record 201
+Sign out 201
+critic sign in 201
+Journal 200
+Sign out 201
+{ total: 20, pending: 0, failed: 0 }

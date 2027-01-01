@@ -1,0 +1,228 @@
+{
+  "phase": "Published",
+  "version": 19,
+  "pending": [],
+  "tick": 8,
+  "cells": [
+    0,
+    8,
+    13
+  ],
+  "previous": [
+    0,
+    8,
+    13
+  ],
+  "energy": 13,
+  "loss": 1701,
+  "fault": true,
+  "score": {
+    "title": "The Ferryman",
+    "home": [
+      0,
+      8,
+      13
+    ],
+    "blocked": [
+      5,
+      11
+    ],
+    "seal": [
+      0,
+      4,
+      8
+    ],
+    "haze": [
+      2,
+      12,
+      4,
+      10,
+      20,
+      6,
+      2,
+      3
+    ],
+    "cues": [
+      {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  "model": {
+    "version": "logit-2",
+    "w": [
+      -2.5519022862795917,
+      3.902771851837357,
+      3.060104065228651,
+      -2.517644133756289
+    ],
+    "trainingRows": 1500,
+    "features": [
+      "1",
+      "contrast/100",
+      "focus/100",
+      "haze/25"
+    ]
+  },
+  "preferred": false,
+  "release": "festival-v1",
+  "masks": [
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      4,
+      8
+    ],
+    [
+      0,
+      4,
+      7
+    ]
+  ],
+  "diffs": [
+    {
+      "missing": [],
+      "extra": []
+    },
+    {
+      "missing": [],
+      "extra": []
+    },
+    {
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "distance": [
+    0,
+    0,
+    0
+  ],
+  "match": true,
+  "wall": {
+    "fresh": [],
+    "retained": [],
+    "shared": [
+      0,
+      4,
+      7
+    ],
+    "visible": [
+      0,
+      4,
+      7
+    ],
+    "breach": false,
+    "marks": [
+      {
+        "pixel": 0,
+        "previous": [
+          "A"
+        ],
+        "current": [
+          "A"
+        ]
+      },
+      {
+        "pixel": 4,
+        "previous": [
+          "B"
+        ],
+        "current": [
+          "B"
+        ]
+      },
+      {
+        "pixel": 7,
+        "previous": [
+          "C"
+        ],
+        "current": [
+          "C"
+        ]
+      }
+    ]
+  }
+}

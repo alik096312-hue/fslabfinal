@@ -1,0 +1,236 @@
+{
+  "phase": "Published",
+  "version": 19,
+  "pending": [],
+  "tick": 8,
+  "cells": [
+    0,
+    2,
+    16
+  ],
+  "previous": [
+    0,
+    5,
+    16
+  ],
+  "energy": 14,
+  "loss": 2044,
+  "fault": true,
+  "score": {
+    "title": "The Twins",
+    "home": [
+      0,
+      2,
+      16
+    ],
+    "blocked": [
+      4,
+      9
+    ],
+    "seal": [
+      0,
+      2,
+      6
+    ],
+    "haze": [
+      2,
+      12,
+      4,
+      10,
+      20,
+      6,
+      2,
+      3
+    ],
+    "cues": [
+      {
+        "tick": 2,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 4,
+        "masks": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 6,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "model": {
+    "version": "logit-2",
+    "w": [
+      -2.5519022862795917,
+      3.902771851837357,
+      3.060104065228651,
+      -2.517644133756289
+    ],
+    "trainingRows": 1500,
+    "features": [
+      "1",
+      "contrast/100",
+      "focus/100",
+      "haze/25"
+    ]
+  },
+  "preferred": true,
+  "release": "festival-v1",
+  "masks": [
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      2,
+      7
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "diffs": [
+    {
+      "missing": [],
+      "extra": []
+    },
+    {
+      "missing": [],
+      "extra": []
+    },
+    {
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "distance": [
+    0,
+    0,
+    0
+  ],
+  "match": true,
+  "wall": {
+    "fresh": [
+      2
+    ],
+    "retained": [
+      3
+    ],
+    "shared": [
+      0,
+      8
+    ],
+    "visible": [
+      0,
+      2,
+      3,
+      8
+    ],
+    "breach": false,
+    "marks": [
+      {
+        "pixel": 0,
+        "previous": [
+          "A"
+        ],
+        "current": [
+          "A"
+        ]
+      },
+      {
+        "pixel": 2,
+        "previous": [],
+        "current": [
+          "B"
+        ]
+      },
+      {
+        "pixel": 3,
+        "previous": [
+          "B"
+        ],
+        "current": []
+      },
+      {
+        "pixel": 8,
+        "previous": [
+          "C"
+        ],
+        "current": [
+          "C"
+        ]
+      }
+    ]
+  }
+}

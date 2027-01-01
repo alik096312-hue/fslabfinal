@@ -1,0 +1,1290 @@
+{
+  "score": {
+    "title": "The Ferryman",
+    "home": [
+      0,
+      8,
+      13
+    ],
+    "blocked": [
+      5,
+      11
+    ],
+    "seal": [
+      0,
+      4,
+      8
+    ],
+    "haze": [
+      2,
+      12,
+      4,
+      10,
+      20,
+      6,
+      2,
+      3
+    ],
+    "cues": [
+      {
+        "tick": 2,
+        "masks": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 4,
+        "masks": [
+          [
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 6,
+        "masks": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            4,
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  "model": {
+    "version": "logit-2",
+    "w": [
+      -2.5519022862795917,
+      3.902771851837357,
+      3.060104065228651,
+      -2.517644133756289
+    ],
+    "trainingRows": 1500,
+    "features": [
+      "1",
+      "contrast/100",
+      "focus/100",
+      "haze/25"
+    ]
+  },
+  "plan": null,
+  "states": 31,
+  "geometric": 42,
+  "targets": [],
+  "alternatives": [
+    {
+      "target": [
+        0,
+        8,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        8,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        8,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        8,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        8,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        7,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        7,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        8,
+        4
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        17,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        1,
+        8,
+        4
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        17,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        3,
+        8,
+        4
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        7,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        7,
+        4
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        10
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        12
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        14
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        16
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        17,
+        13
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        9,
+        8,
+        4
+      ],
+      "value": null
+    },
+    {
+      "target": [
+        0,
+        17,
+        4
+      ],
+      "value": null
+    }
+  ],
+  "certificate": {
+    "root": "0:0:0,8,13",
+    "nodes": {
+      "0:0:0,8,13": {
+        "tick": 0,
+        "cells": [
+          0,
+          8,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [
+          {
+            "target": [
+              0,
+              8,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:0,8,13"
+          },
+          {
+            "target": [
+              1,
+              8,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:1,8,13"
+          },
+          {
+            "target": [
+              3,
+              8,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:3,8,13"
+          },
+          {
+            "target": [
+              0,
+              7,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:0,7,13"
+          },
+          {
+            "target": [
+              0,
+              8,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:0,8,10"
+          },
+          {
+            "target": [
+              0,
+              8,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:0,8,12"
+          },
+          {
+            "target": [
+              0,
+              8,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              0,
+              8,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              1,
+              7,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:1,7,13"
+          },
+          {
+            "target": [
+              1,
+              8,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:1,8,10"
+          },
+          {
+            "target": [
+              1,
+              8,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:1,8,12"
+          },
+          {
+            "target": [
+              1,
+              8,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              1,
+              8,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              3,
+              7,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:3,7,13"
+          },
+          {
+            "target": [
+              3,
+              8,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:3,8,10"
+          },
+          {
+            "target": [
+              3,
+              8,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:3,8,12"
+          },
+          {
+            "target": [
+              3,
+              8,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              3,
+              8,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              9,
+              8,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:9,8,13"
+          },
+          {
+            "target": [
+              0,
+              7,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:0,7,10"
+          },
+          {
+            "target": [
+              0,
+              7,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:0,7,12"
+          },
+          {
+            "target": [
+              0,
+              7,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              0,
+              7,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              0,
+              17,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:0,17,13"
+          },
+          {
+            "target": [
+              0,
+              8,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:0,8,4"
+          },
+          {
+            "target": [
+              1,
+              17,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:1,17,13"
+          },
+          {
+            "target": [
+              1,
+              8,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:1,8,4"
+          },
+          {
+            "target": [
+              3,
+              17,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:3,17,13"
+          },
+          {
+            "target": [
+              3,
+              8,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:3,8,4"
+          },
+          {
+            "target": [
+              9,
+              7,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:9,7,13"
+          },
+          {
+            "target": [
+              9,
+              8,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:9,8,10"
+          },
+          {
+            "target": [
+              9,
+              8,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:9,8,12"
+          },
+          {
+            "target": [
+              9,
+              8,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              9,
+              8,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              0,
+              7,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:0,7,4"
+          },
+          {
+            "target": [
+              0,
+              17,
+              10
+            ],
+            "stall": -1,
+            "to": "1:0:0,17,10"
+          },
+          {
+            "target": [
+              0,
+              17,
+              12
+            ],
+            "stall": -1,
+            "to": "1:0:0,17,12"
+          },
+          {
+            "target": [
+              0,
+              17,
+              14
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              0,
+              17,
+              16
+            ],
+            "stall": -1,
+            "reason": "seal"
+          },
+          {
+            "target": [
+              9,
+              17,
+              13
+            ],
+            "stall": -1,
+            "to": "1:0:9,17,13"
+          },
+          {
+            "target": [
+              9,
+              8,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:9,8,4"
+          },
+          {
+            "target": [
+              0,
+              17,
+              4
+            ],
+            "stall": -1,
+            "to": "1:0:0,17,4"
+          }
+        ]
+      },
+      "1:0:0,8,13": {
+        "tick": 1,
+        "cells": [
+          0,
+          8,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,8,13": {
+        "tick": 1,
+        "cells": [
+          1,
+          8,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,8,13": {
+        "tick": 1,
+        "cells": [
+          3,
+          8,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,7,13": {
+        "tick": 1,
+        "cells": [
+          0,
+          7,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,8,10": {
+        "tick": 1,
+        "cells": [
+          0,
+          8,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,8,12": {
+        "tick": 1,
+        "cells": [
+          0,
+          8,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,7,13": {
+        "tick": 1,
+        "cells": [
+          1,
+          7,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,8,10": {
+        "tick": 1,
+        "cells": [
+          1,
+          8,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,8,12": {
+        "tick": 1,
+        "cells": [
+          1,
+          8,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,7,13": {
+        "tick": 1,
+        "cells": [
+          3,
+          7,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,8,10": {
+        "tick": 1,
+        "cells": [
+          3,
+          8,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,8,12": {
+        "tick": 1,
+        "cells": [
+          3,
+          8,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,8,13": {
+        "tick": 1,
+        "cells": [
+          9,
+          8,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,7,10": {
+        "tick": 1,
+        "cells": [
+          0,
+          7,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,7,12": {
+        "tick": 1,
+        "cells": [
+          0,
+          7,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,17,13": {
+        "tick": 1,
+        "cells": [
+          0,
+          17,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,8,4": {
+        "tick": 1,
+        "cells": [
+          0,
+          8,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,17,13": {
+        "tick": 1,
+        "cells": [
+          1,
+          17,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:1,8,4": {
+        "tick": 1,
+        "cells": [
+          1,
+          8,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,17,13": {
+        "tick": 1,
+        "cells": [
+          3,
+          17,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:3,8,4": {
+        "tick": 1,
+        "cells": [
+          3,
+          8,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,7,13": {
+        "tick": 1,
+        "cells": [
+          9,
+          7,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,8,10": {
+        "tick": 1,
+        "cells": [
+          9,
+          8,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,8,12": {
+        "tick": 1,
+        "cells": [
+          9,
+          8,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,7,4": {
+        "tick": 1,
+        "cells": [
+          0,
+          7,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,17,10": {
+        "tick": 1,
+        "cells": [
+          0,
+          17,
+          10
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,17,12": {
+        "tick": 1,
+        "cells": [
+          0,
+          17,
+          12
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,17,13": {
+        "tick": 1,
+        "cells": [
+          9,
+          17,
+          13
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:9,8,4": {
+        "tick": 1,
+        "cells": [
+          9,
+          8,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      },
+      "1:0:0,17,4": {
+        "tick": 1,
+        "cells": [
+          0,
+          17,
+          4
+        ],
+        "fault": false,
+        "value": null,
+        "edges": [],
+        "bound": 2
+      }
+    }
+  },
+  "placements": [
+    {
+      "tick": 2,
+      "occupied": 0,
+      "assignments": 0
+    },
+    {
+      "tick": 4,
+      "occupied": 1,
+      "assignments": 6
+    },
+    {
+      "tick": 6,
+      "occupied": 1,
+      "assignments": 6
+    },
+    {
+      "tick": 8,
+      "occupied": 1,
+      "assignments": 6
+    }
+  ],
+  "worst": [],
+  "uninterruptedTrace": [],
+  "uninterrupted": null,
+  "values": {
+    "0:0:0,8,13": null,
+    "1:0:0,8,13": null,
+    "1:0:1,8,13": null,
+    "1:0:3,8,13": null,
+    "1:0:0,7,13": null,
+    "1:0:0,8,10": null,
+    "1:0:0,8,12": null,
+    "1:0:1,7,13": null,
+    "1:0:1,8,10": null,
+    "1:0:1,8,12": null,
+    "1:0:3,7,13": null,
+    "1:0:3,8,10": null,
+    "1:0:3,8,12": null,
+    "1:0:9,8,13": null,
+    "1:0:0,7,10": null,
+    "1:0:0,7,12": null,
+    "1:0:0,17,13": null,
+    "1:0:0,8,4": null,
+    "1:0:1,17,13": null,
+    "1:0:1,8,4": null,
+    "1:0:3,17,13": null,
+    "1:0:3,8,4": null,
+    "1:0:9,7,13": null,
+    "1:0:9,8,10": null,
+    "1:0:9,8,12": null,
+    "1:0:0,7,4": null,
+    "1:0:0,17,10": null,
+    "1:0:0,17,12": null,
+    "1:0:9,17,13": null,
+    "1:0:9,8,4": null,
+    "1:0:0,17,4": null
+  },
+  "elapsedMs": 3.1194960000000265,
+  "peakKiB": 64112,
+  "scoreTitle": "The Ferryman",
+  "modelVersion": "logit-2",
+  "check": {
+    "cost": null,
+    "verified": 31,
+    "feasible": false,
+    "exhaustiveStates": 31,
+    "preferred": null
+  }
+}

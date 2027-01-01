@@ -1,0 +1,7570 @@
+[
+  {
+    "seq": 226,
+    "show": "preferred-1798777358593",
+    "version": 1,
+    "actor": "director",
+    "key": "beat-0",
+    "command": {
+      "key": "beat-0",
+      "version": 0,
+      "action": "open"
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 1,
+      "pending": [],
+      "tick": 0,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 1,
+      "pending": [],
+      "tick": 0,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          2,
+          8
+        ],
+        "retained": [],
+        "shared": [],
+        "visible": [
+          0,
+          2,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "a762468b-bc01-4c00-9704-b8195f0c98c6",
+    "at": "2027-01-01T04:22:38.643Z"
+  },
+  {
+    "seq": 227,
+    "show": "preferred-1798777358593",
+    "version": 2,
+    "actor": "director",
+    "key": "beat-1",
+    "command": {
+      "key": "beat-1",
+      "version": 1,
+      "action": "queue",
+      "target": [
+        3,
+        5,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 0,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 0,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [],
+      "energy": 0,
+      "loss": 0,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0,
+          2,
+          8
+        ],
+        "retained": [],
+        "shared": [],
+        "visible": [
+          0,
+          2,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "4775d258-d61e-4a11-aef2-f54b2c9f0ffb",
+    "at": "2027-01-01T04:22:38.689Z"
+  },
+  {
+    "seq": 228,
+    "show": "preferred-1798777358593",
+    "version": 3,
+    "actor": "operator",
+    "key": "beat-2",
+    "command": {
+      "key": "beat-2",
+      "version": 2,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 3,
+      "pending": [],
+      "tick": 1,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        0,
+        2,
+        16
+      ],
+      "energy": 2,
+      "loss": 194,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 3,
+      "pending": [],
+      "tick": 1,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        0,
+        2,
+        16
+      ],
+      "energy": 2,
+      "loss": 194,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1,
+          3
+        ],
+        "retained": [
+          0,
+          2
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "c891bae4-dada-481b-a7a8-176e331dc0d1",
+    "at": "2027-01-01T04:22:38.743Z"
+  },
+  {
+    "seq": 229,
+    "show": "preferred-1798777358593",
+    "version": 4,
+    "actor": "director",
+    "key": "beat-3",
+    "command": {
+      "key": "beat-3",
+      "version": 3,
+      "action": "queue",
+      "target": [
+        3,
+        5,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 1,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        0,
+        2,
+        16
+      ],
+      "energy": 2,
+      "loss": 194,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 1,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        0,
+        2,
+        16
+      ],
+      "energy": 2,
+      "loss": 194,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 2,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1,
+          3
+        ],
+        "retained": [
+          0,
+          2
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "0696bb76-6956-430d-975a-44c635811013",
+    "at": "2027-01-01T04:22:38.796Z"
+  },
+  {
+    "seq": 230,
+    "show": "preferred-1798777358593",
+    "version": 5,
+    "actor": "operator",
+    "key": "beat-4",
+    "command": {
+      "key": "beat-4",
+      "version": 4,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 5,
+      "pending": [],
+      "tick": 2,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 2,
+      "loss": 356,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 5,
+      "pending": [],
+      "tick": 2,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 2,
+      "loss": 356,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          1,
+          3,
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "d2ec172d-b136-4b95-9e59-5f021d35710f",
+    "at": "2027-01-01T04:22:38.829Z"
+  },
+  {
+    "seq": 231,
+    "show": "preferred-1798777358593",
+    "version": 6,
+    "actor": "director",
+    "key": "beat-5",
+    "command": {
+      "key": "beat-5",
+      "version": 5,
+      "action": "queue",
+      "target": [
+        12,
+        14,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 6,
+      "pending": [
+        12,
+        14,
+        16
+      ],
+      "tick": 2,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 2,
+      "loss": 356,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 6,
+      "pending": [
+        12,
+        14,
+        16
+      ],
+      "tick": 2,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 2,
+      "loss": 356,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          1,
+          3,
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "3a3a77b4-ceb9-4651-a7b9-96e5a0bacd56",
+    "at": "2027-01-01T04:22:38.880Z"
+  },
+  {
+    "seq": 232,
+    "show": "preferred-1798777358593",
+    "version": 7,
+    "actor": "operator",
+    "key": "beat-6",
+    "command": {
+      "key": "beat-6",
+      "version": 6,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 7,
+      "pending": [],
+      "tick": 3,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 6,
+      "loss": 747,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 7,
+      "pending": [],
+      "tick": 3,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 6,
+      "loss": 747,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          6
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 6,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "6d0ea509-7dca-4e82-9b07-dca9d75cbb93",
+    "at": "2027-01-01T04:22:38.912Z"
+  },
+  {
+    "seq": 233,
+    "show": "preferred-1798777358593",
+    "version": 8,
+    "actor": "director",
+    "key": "beat-7",
+    "command": {
+      "key": "beat-7",
+      "version": 7,
+      "action": "queue",
+      "target": [
+        12,
+        14,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 8,
+      "pending": [
+        12,
+        14,
+        16
+      ],
+      "tick": 3,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 6,
+      "loss": 747,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 8,
+      "pending": [
+        12,
+        14,
+        16
+      ],
+      "tick": 3,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 6,
+      "loss": 747,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 4,
+        "masks": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          6
+        ],
+        "retained": [
+          1,
+          3
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 6,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "f8f21910-eb32-4e6f-8eb6-9de2c35715d9",
+    "at": "2027-01-01T04:22:38.949Z"
+  },
+  {
+    "seq": 234,
+    "show": "preferred-1798777358593",
+    "version": 9,
+    "actor": "operator",
+    "key": "beat-8",
+    "command": {
+      "key": "beat-8",
+      "version": 8,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 9,
+      "pending": [],
+      "tick": 4,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 6,
+      "loss": 1004,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 9,
+      "pending": [],
+      "tick": 4,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 6,
+      "loss": 1004,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          6,
+          8
+        ],
+        "visible": [
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "1e895b61-7278-476f-aa97-f40c6a8664ea",
+    "at": "2027-01-01T04:22:39.010Z"
+  },
+  {
+    "seq": 235,
+    "show": "preferred-1798777358593",
+    "version": 10,
+    "actor": "director",
+    "key": "beat-9",
+    "command": {
+      "key": "beat-9",
+      "version": 9,
+      "action": "queue",
+      "target": [
+        3,
+        5,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 10,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 4,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 6,
+      "loss": 1004,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 10,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 4,
+      "cells": [
+        12,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 6,
+      "loss": 1004,
+      "fault": false,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [],
+        "retained": [],
+        "shared": [
+          6,
+          8
+        ],
+        "visible": [
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "7e37799a-bd6a-4e07-900c-b4fb745584cf",
+    "at": "2027-01-01T04:22:39.041Z"
+  },
+  {
+    "seq": 236,
+    "show": "preferred-1798777358593",
+    "version": 11,
+    "actor": "operator",
+    "key": "beat-10",
+    "command": {
+      "key": "beat-10",
+      "version": 10,
+      "action": "record",
+      "stall": 1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 11,
+      "pending": [],
+      "tick": 5,
+      "cells": [
+        3,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 10,
+      "loss": 1640,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 11,
+      "pending": [],
+      "tick": 5,
+      "cells": [
+        3,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 10,
+      "loss": 1640,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1
+        ],
+        "retained": [
+          6
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          1,
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "aa5e17f1-8e81-42a3-a73d-3b9e3ec23840",
+    "at": "2027-01-01T04:22:39.105Z"
+  },
+  {
+    "seq": 237,
+    "show": "preferred-1798777358593",
+    "version": 12,
+    "actor": "director",
+    "key": "beat-11",
+    "command": {
+      "key": "beat-11",
+      "version": 11,
+      "action": "queue",
+      "target": [
+        3,
+        5,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 12,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 5,
+      "cells": [
+        3,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 10,
+      "loss": 1640,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 12,
+      "pending": [
+        3,
+        5,
+        16
+      ],
+      "tick": 5,
+      "cells": [
+        3,
+        14,
+        16
+      ],
+      "previous": [
+        12,
+        14,
+        16
+      ],
+      "energy": 10,
+      "loss": 1640,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 6,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          1
+        ],
+        "retained": [
+          6
+        ],
+        "shared": [
+          8
+        ],
+        "visible": [
+          1,
+          6,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 6,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "f7cee7bc-d6df-4723-abce-9846ac5e0468",
+    "at": "2027-01-01T04:22:39.154Z"
+  },
+  {
+    "seq": 238,
+    "show": "preferred-1798777358593",
+    "version": 13,
+    "actor": "operator",
+    "key": "beat-12",
+    "command": {
+      "key": "beat-12",
+      "version": 12,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 13,
+      "pending": [],
+      "tick": 6,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        14,
+        16
+      ],
+      "energy": 12,
+      "loss": 1803,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 13,
+      "pending": [],
+      "tick": 6,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        14,
+        16
+      ],
+      "energy": 12,
+      "loss": 1803,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          3
+        ],
+        "retained": [],
+        "shared": [
+          1,
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "13dc9f82-1517-4d51-9977-3e330140ce40",
+    "at": "2027-01-01T04:22:39.217Z"
+  },
+  {
+    "seq": 239,
+    "show": "preferred-1798777358593",
+    "version": 14,
+    "actor": "director",
+    "key": "beat-13",
+    "command": {
+      "key": "beat-13",
+      "version": 13,
+      "action": "queue",
+      "target": [
+        0,
+        5,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 14,
+      "pending": [
+        0,
+        5,
+        16
+      ],
+      "tick": 6,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        14,
+        16
+      ],
+      "energy": 12,
+      "loss": 1803,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 14,
+      "pending": [
+        0,
+        5,
+        16
+      ],
+      "tick": 6,
+      "cells": [
+        3,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        14,
+        16
+      ],
+      "energy": 12,
+      "loss": 1803,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          3
+        ],
+        "retained": [],
+        "shared": [
+          1,
+          8
+        ],
+        "visible": [
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "B",
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "364594d0-c26e-4450-a4a5-a584b2b1140f",
+    "at": "2027-01-01T04:22:39.299Z"
+  },
+  {
+    "seq": 240,
+    "show": "preferred-1798777358593",
+    "version": 15,
+    "actor": "operator",
+    "key": "beat-14",
+    "command": {
+      "key": "beat-14",
+      "version": 14,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 15,
+      "pending": [],
+      "tick": 7,
+      "cells": [
+        0,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 13,
+      "loss": 1918,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 15,
+      "pending": [],
+      "tick": 7,
+      "cells": [
+        0,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 13,
+      "loss": 1918,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0
+        ],
+        "retained": [
+          1
+        ],
+        "shared": [
+          3,
+          8
+        ],
+        "visible": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "df4adf7c-4f83-4332-871a-652056fe867b",
+    "at": "2027-01-01T04:22:39.348Z"
+  },
+  {
+    "seq": 241,
+    "show": "preferred-1798777358593",
+    "version": 16,
+    "actor": "director",
+    "key": "beat-15",
+    "command": {
+      "key": "beat-15",
+      "version": 15,
+      "action": "queue",
+      "target": [
+        0,
+        2,
+        16
+      ]
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 16,
+      "pending": [
+        0,
+        2,
+        16
+      ],
+      "tick": 7,
+      "cells": [
+        0,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 13,
+      "loss": 1918,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Pending",
+      "version": 16,
+      "pending": [
+        0,
+        2,
+        16
+      ],
+      "tick": 7,
+      "cells": [
+        0,
+        5,
+        16
+      ],
+      "previous": [
+        3,
+        5,
+        16
+      ],
+      "energy": 13,
+      "loss": 1918,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          8
+        ]
+      ],
+      "diffs": [],
+      "distance": [],
+      "match": true,
+      "next": {
+        "tick": 8,
+        "masks": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ]
+        ]
+      },
+      "wall": {
+        "fresh": [
+          0
+        ],
+        "retained": [
+          1
+        ],
+        "shared": [
+          3,
+          8
+        ],
+        "visible": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 1,
+            "previous": [
+              "A"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "91f03231-885c-44b5-8895-2b10deeb1a4e",
+    "at": "2027-01-01T04:22:39.389Z"
+  },
+  {
+    "seq": 242,
+    "show": "preferred-1798777358593",
+    "version": 17,
+    "actor": "operator",
+    "key": "beat-16",
+    "command": {
+      "key": "beat-16",
+      "version": 16,
+      "action": "record",
+      "stall": -1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 17,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Live",
+      "version": 17,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [
+          2
+        ],
+        "retained": [
+          3
+        ],
+        "shared": [
+          0,
+          8
+        ],
+        "visible": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "614a8846-f258-49b6-92ee-730da33c43eb",
+    "at": "2027-01-01T04:22:39.437Z"
+  },
+  {
+    "seq": 243,
+    "show": "preferred-1798777358593",
+    "version": 18,
+    "actor": "director",
+    "key": "beat-17",
+    "command": {
+      "key": "beat-17",
+      "version": 17,
+      "action": "submit"
+    },
+    "snapshot": {
+      "phase": "Review",
+      "version": 18,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Review",
+      "version": 18,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [
+          2
+        ],
+        "retained": [
+          3
+        ],
+        "shared": [
+          0,
+          8
+        ],
+        "visible": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "12309998-4b36-487b-b647-566d130e8ba5",
+    "at": "2027-01-01T04:22:39.478Z"
+  },
+  {
+    "seq": 244,
+    "show": "preferred-1798777358593",
+    "version": 19,
+    "actor": "critic",
+    "key": "beat-18",
+    "command": {
+      "key": "beat-18",
+      "version": 18,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 19,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1"
+    },
+    "response": {
+      "phase": "Published",
+      "version": 19,
+      "pending": [],
+      "tick": 8,
+      "cells": [
+        0,
+        2,
+        16
+      ],
+      "previous": [
+        0,
+        5,
+        16
+      ],
+      "energy": 14,
+      "loss": 2044,
+      "fault": true,
+      "score": {
+        "title": "The Twins",
+        "home": [
+          0,
+          2,
+          16
+        ],
+        "blocked": [
+          4,
+          9
+        ],
+        "seal": [
+          0,
+          2,
+          6
+        ],
+        "haze": [
+          2,
+          12,
+          4,
+          10,
+          20,
+          6,
+          2,
+          3
+        ],
+        "cues": [
+          {
+            "tick": 2,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 4,
+            "masks": [
+              [
+                3,
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 6,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "tick": 8,
+            "masks": [
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "model": {
+        "version": "logit-2",
+        "w": [
+          -2.5519022862795917,
+          3.902771851837357,
+          3.060104065228651,
+          -2.517644133756289
+        ],
+        "trainingRows": 1500,
+        "features": [
+          "1",
+          "contrast/100",
+          "focus/100",
+          "haze/25"
+        ]
+      },
+      "preferred": true,
+      "release": "festival-v1",
+      "masks": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        },
+        {
+          "missing": [],
+          "extra": []
+        }
+      ],
+      "distance": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "wall": {
+        "fresh": [
+          2
+        ],
+        "retained": [
+          3
+        ],
+        "shared": [
+          0,
+          8
+        ],
+        "visible": [
+          0,
+          2,
+          3,
+          8
+        ],
+        "breach": false,
+        "marks": [
+          {
+            "pixel": 0,
+            "previous": [
+              "A"
+            ],
+            "current": [
+              "A"
+            ]
+          },
+          {
+            "pixel": 2,
+            "previous": [],
+            "current": [
+              "B"
+            ]
+          },
+          {
+            "pixel": 3,
+            "previous": [
+              "B"
+            ],
+            "current": []
+          },
+          {
+            "pixel": 8,
+            "previous": [
+              "C"
+            ],
+            "current": [
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    "request": "219f2bb2-87e1-46ed-9815-66795250ffef",
+    "at": "2027-01-01T04:22:39.585Z"
+  }
+]

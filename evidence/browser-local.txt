@@ -1,0 +1,10 @@
+Isolated SQLite orbit · PORT=3282 DB_FILE=/tmp/ui.sqlite npm start
+BASE_URL=http://127.0.0.1:3282 node scripts/browser.cjs
+PASS policy · expand stall branch, export opening proof and independently verify
+PASS director · open, remove privately, calculate, preview without write and queue v2
+PASS refusal · stationary cube stall preview rejected without advancing Pending
+PASS operator · mobile receipt, stall consumed, cross-desk update within 10s
+PASS history · pending v2 preserved through offline and reconnect, writes disabled
+PASS playback · step, back, replay and pause from historical state
+PASS critic · inspect report, verify and publish v19, log out
+PASS editor · private Matinee challenge, proposal, explicit consent, linked show, publication unchanged
